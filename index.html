@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idea Cards Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Idea Cards Board</h1>
+            <p class="subtitle">Organize and filter your ideas by category</p>
+        </header>
+
+        <div class="filter-section">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="design">Design</button>
+            <button class="filter-btn" data-category="development">Development</button>
+            <button class="filter-btn" data-category="marketing">Marketing</button>
+            <button class="filter-btn" data-category="product">Product</button>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid">
+            <div class="card" data-category="design">
+                <div class="card-header">
+                    <span class="category-badge design">Design</span>
+                </div>
+                <h3 class="card-title">Redesign Landing Page</h3>
+                <p class="card-description">Create a modern, user-friendly landing page with improved conversion rates.</p>
+            </div>
+
+            <div class="card" data-category="development">
+                <div class="card-header">
+                    <span class="category-badge development">Development</span>
+                </div>
+                <h3 class="card-title">API Integration</h3>
+                <p class="card-description">Integrate third-party API for payment processing.</p>
+            </div>
+
+            <div class="card" data-category="marketing">
+                <div class="card-header">
+                    <span class="category-badge marketing">Marketing</span>
+                </div>
+                <h3 class="card-title">Social Media Campaign</h3>
+                <p class="card-description">Launch a new campaign targeting Gen Z audience on TikTok and Instagram.</p>
+            </div>
+
+            <div class="card" data-category="product">
+                <div class="card-header">
+                    <span class="category-badge product">Product</span>
+                </div>
+                <h3 class="card-title">Feature: Dark Mode</h3>
+                <p class="card-description">Add dark mode support to improve user experience during night usage.</p>
+            </div>
+
+            <div class="card" data-category="design">
+                <div class="card-header">
+                    <span class="category-badge design">Design</span>
+                </div>
+                <h3 class="card-title">Mobile App UI</h3>
+                <p class="card-description">Design intuitive mobile interface for iOS and Android platforms.</p>
+            </div>
+
+            <div class="card" data-category="development">
+                <div class="card-header">
+                    <span class="category-badge development">Development</span>
+                </div>
+                <h3 class="card-title">Performance Optimization</h3>
+                <p class="card-description">Improve page load times and optimize database queries.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
